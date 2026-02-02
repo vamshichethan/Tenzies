@@ -38,13 +38,13 @@ This is a simple **Tenzies game** built using **React** as part of the Scrimba R
 
 ## 📁 Project Structure
 
+
 tenzies/
 │
 ├── public/
 │
 ├── src/
-│ ├── components/
-│ │ └── Die.jsx
+│ ├── Die.jsx
 │ ├── App.jsx
 │ ├── main.jsx
 │ ├── style.css
