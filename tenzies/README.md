@@ -1,16 +1,54 @@
-# React + Vite
+# 🎲 Tenzies Game (Scrimba React Project)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple **Tenzies game** built using **React** as part of the Scrimba React course. The goal of the game is to roll the dice until all dice show the same number. You can "hold" dice to prevent them from changing between rolls.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite / Create React App
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎮 How to Play
+
+1. Click the **Roll** button to roll all dice  
+2. Click on a die to **hold** it at its current value  
+3. Keep rolling until **all dice show the same number**  
+4. Once you win, click **New Game** to play again  
+
+---
+
+## ✨ Features
+
+- 🎲 Random dice generation  
+- 📌 Hold dice functionality  
+- 🏆 Win detection logic  
+- 🔁 New game reset  
+- ⏱️ (Optional) Timer  
+- 🧮 (Optional) Roll counter  
+- 🎉 Confetti effect on win  
+
+---
+
+## 📁 Project Structure
+
+tenzies/
+│
+├── public/
+│
+├── src/
+│ ├── components/
+│ │ └── Die.jsx
+│ ├── App.jsx
+│ ├── main.jsx
+│ ├── style.css
+│
+├── package.json
+└── README.md
+
